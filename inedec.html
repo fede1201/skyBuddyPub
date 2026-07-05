@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SkyBuddy — Your flight, handled.</title>
+<meta name="description" content="Add a flight and SkyBuddy tracks it door to door: gates, delays, baggage belt, connections. With Buddy watching over every leg.">
+<style>
+  :root {
+    --ink: #000;
+    --paper: #fff;
+    --secondary: #8a8a8e;
+    --hairline: #ededed;
+    --chip-bg: #ffe24d;
+    --chip-text: #453a00;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 680px; margin: 0 auto; padding: 0 24px; }
+
+  header { padding: 28px 0; }
+  .wordmark { font-size: 20px; font-weight: 800; letter-spacing: -0.02em; }
+
+  .hero { padding: 72px 0 56px; }
+  .chip {
+    display: inline-block;
+    background: var(--chip-bg);
+    color: var(--chip-text);
+    font-size: 12px;
+    font-weight: 700;
+    padding: 5px 10px;
+    border-radius: 8px;
+    margin-bottom: 24px;
+  }
+  h1 {
+    font-size: clamp(40px, 9vw, 64px);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.02;
+  }
+  .sub {
+    margin-top: 20px;
+    font-size: 18px;
+    line-height: 1.55;
+    color: var(--secondary);
+    max-width: 46ch;
+  }
+  .buddy { font-size: 40px; margin-top: 32px; }
+
+  .features { border-top: 1px solid var(--hairline); }
+  .feature {
+    display: flex;
+    gap: 16px;
+    align-items: baseline;
+    padding: 22px 0;
+    border-bottom: 1px solid var(--hairline);
+  }
+  .feature b { font-size: 16px; font-weight: 700; white-space: nowrap; }
+  .feature span { font-size: 15px; color: var(--secondary); line-height: 1.5; }
+
+  footer { padding: 40px 0 56px; font-size: 13px; color: var(--secondary); }
+  footer p + p { margin-top: 8px; }
+  footer a { color: var(--secondary); text-decoration: underline; text-underline-offset: 2px; }
+  footer a:hover { color: var(--ink); }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="wordmark">SkyBuddy</div>
+    </header>
+
+    <section class="hero">
+      <span class="chip">COMING SOON TO iOS</span>
+      <h1>Your flight,<br>handled.</h1>
+      <p class="sub">
+        Add a flight number — SkyBuddy takes it from there. Gates, terminals,
+        delays, baggage belts and connections, tracked live from your front
+        door to the arrivals hall.
+      </p>
+      <div class="buddy" role="img" aria-label="Buddy, the SkyBuddy mascot">🐰</div>
+    </section>
+
+    <section class="features" aria-label="Features">
+      <div class="feature">
+        <b>Live tracking</b>
+        <span>Your aircraft on the map in real time, takeoff to touchdown — even offline.</span>
+      </div>
+      <div class="feature">
+        <b>Door to door</b>
+        <span>When to leave home, where to board, which belt your bag lands on.</span>
+      </div>
+      <div class="feature">
+        <b>Buddy has your back</b>
+        <span>Proactive heads-ups on delays, gate changes and tight connections.</span>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2026 SkyBuddy</p>
+      <p>Airline logos by <a href="https://logostream.aero" rel="noopener">Logostream</a></p>
+    </footer>
+  </div>
+</body>
+</html>
